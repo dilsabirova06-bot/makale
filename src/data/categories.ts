@@ -1,0 +1,87 @@
+import type { Chapter } from '../types/book';
+import { BOOK_ASSETS } from './assets';
+
+export const CHAPTERS: Chapter[] = [
+  {
+    id: 'doga-ve-evren',
+    number: '01',
+    title: 'Doğa ve Evren',
+    shortTitle: 'Doğa',
+    description: 'Gökyüzü, hava olayları, yer bilimi ve doğanın büyüleyici olayları.',
+    image: BOOK_ASSETS.rainbowHero,
+    startPage: 1,
+    motif: 'cosmos',
+    accentHex: '#1B6593',
+  },
+  {
+    id: 'hayvanlar-dunyasi',
+    number: '02',
+    title: 'Hayvanlar Dünyası',
+    shortTitle: 'Hayvanlar',
+    description: 'Hayvanların davranışları, duyuları ve şaşırtıcı uyum yetenekleri.',
+    image: BOOK_ASSETS.octopusReef,
+    startPage: 33,
+    motif: 'fauna',
+    accentHex: '#256147',
+  },
+  {
+    id: 'bilim-ve-teknoloji',
+    number: '03',
+    title: 'Bilim ve Teknoloji',
+    shortTitle: 'Bilim',
+    description: 'Bilimsel keşifler, icatlar, insan beyni ve modern teknolojinin temelleri.',
+    image: BOOK_ASSETS.spaceStation,
+    startPage: 65,
+    motif: 'optics',
+    accentHex: '#244A75',
+  },
+  {
+    id: 'insan-ve-psikoloji',
+    number: '04',
+    title: 'İnsan ve Psikoloji',
+    shortTitle: 'Psikoloji',
+    description: 'Hafıza, uyku, rüyalar, duygular ve insan zihninin çalışma biçimi.',
+    image: BOOK_ASSETS.aiNeural,
+    startPage: 97,
+    motif: 'mind',
+    accentHex: '#6A3F55',
+  },
+  {
+    id: 'tarih-ve-kultur',
+    number: '05',
+    title: 'Tarih ve Kültür',
+    shortTitle: 'Tarih',
+    description: 'Uygarlıklar, gelenekler, ilk kütüphaneler ve kültürel mirasımız.',
+    image: BOOK_ASSETS.ancientLibrary,
+    startPage: 129,
+    motif: 'archive',
+    accentHex: '#874B2F',
+  },
+  {
+    id: 'gunluk-yasam',
+    number: '06',
+    title: 'Günlük Yaşam',
+    shortTitle: 'Yaşam',
+    description: 'Her gün karşılaştığımız nesnelerin ve mutfak olaylarının bilimi.',
+    image: BOOK_ASSETS.turkishCoffee,
+    startPage: 157,
+    motif: 'daily',
+    accentHex: '#4E653A',
+  },
+  {
+    id: 'ilginc-bilgiler',
+    number: '07',
+    title: 'İlginç Bilgiler',
+    shortTitle: 'Keşifler',
+    description: 'Dünyadan ve uzaydan şaşırtıcı gözlemler ve sıra dışı gerçekler.',
+    image: BOOK_ASSETS.auroraBorealis,
+    startPage: 185,
+    motif: 'wonder',
+    accentHex: '#25596A',
+  },
+];
+
+export const CHAPTER_MAP = Object.fromEntries(CHAPTERS.map((c) => [c.id, c])) as Record<
+  Chapter['id'],
+  Chapter
+>;

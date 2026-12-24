@@ -1,0 +1,6 @@
+{
+  "name": "GÜNLÜK MAKALE",
+  "description": "Türkçe Resimli Makale ve Keşif Kitabı — Dilnoza Sabirova. 7 bölümde 50 özgün, ayrıntılı ve resimli Türkçe makale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
